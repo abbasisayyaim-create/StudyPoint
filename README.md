@@ -5,6 +5,7 @@ An Android mobile application built with **Java**, **XML**, and **Firebase** tha
 ## App Preview
 
 
+<img width="1276" height="866" alt="image" src="https://github.com/user-attachments/assets/c55d85f5-acc6-41eb-9a38-f301ab70d036" />
 
 
 (preview.png)
